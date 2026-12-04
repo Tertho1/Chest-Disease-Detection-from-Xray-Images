@@ -93,7 +93,11 @@ Two reproducibility caveats:
 
 ## Running the notebook
 
-Open `notebooks/01_chest_xray_baseline.ipynb` in Google Colab or Jupyter.
+Open `notebooks/01_chest_xray_baseline.ipynb` in Google Colab or Jupyter. For a local run:
+
+```bash
+pip install tensorflow kagglehub matplotlib seaborn scikit-learn opencv-python
+```
 
 1. Cell 0 downloads the dataset with `kagglehub` and copies it to `/content/datasets`. On a local machine, change those paths to a directory you control.
 2. A GPU runtime is strongly recommended (roughly 40–80 seconds per epoch on a Colab GPU).
