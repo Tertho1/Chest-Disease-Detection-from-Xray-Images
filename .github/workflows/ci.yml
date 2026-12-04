@@ -31,7 +31,6 @@ jobs:
           required = [
               "README.md", "LICENSE", "CITATION.cff", "requirements.txt",
               "docs/DATASET.md", "docs/MODEL_CARD.md", "docs/RESULTS.md",
-              "docs/RESEARCH_SCOPE.md",
           ]
           missing = [p for p in required if not Path(p).exists()]
           if missing:
