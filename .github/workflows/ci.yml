@@ -1,0 +1,40 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  sanity:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Compile Python sources
+        run: python -m compileall -q src scripts
+
+      - name: Validate notebook JSON
+        run: python -c "import json; json.load(open('notebooks/01_chest_xray_baseline.ipynb'))"
+
+      - name: Check README links exist
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          required = [
+              "README.md", "LICENSE", "CITATION.cff", "requirements.txt",
+              "docs/DATASET.md", "docs/MODEL_CARD.md", "docs/RESULTS.md",
+              "docs/RESEARCH_SCOPE.md",
+          ]
+          missing = [p for p in required if not Path(p).exists()]
+          if missing:
+              raise SystemExit(f"Missing required files: {missing}")
+          print("All required files present.")
+          PY

@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "Chest X-Ray Disease Detection"
+abstract: "Four-class chest radiograph classification (COVID-19, pneumonia, tuberculosis, normal) with a TensorFlow CNN, evaluation toolkit, and Gradio demo."
+authors:
+  - family-names: Ghosh
+    given-names: Tertho
+date-released: 2026-12-04
+license: MIT
+repository-code: "https://github.com/Tertho1/Chest-Disease-Detection-from-Xray-Images"
+keywords:
+  - chest-x-ray
+  - covid-19
+  - pneumonia
+  - tuberculosis
+  - deep-learning
+  - medical-imaging
+  - tensorflow

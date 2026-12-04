@@ -1,0 +1,51 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# ---- Virtual environments ----
+.venv/
+venv/
+env/
+ENV/
+
+# ---- Data (download with scripts/download_data.py) ----
+data/raw/
+data/chest_xray_split/
+Datasets/
+
+# ---- Generated artifacts ----
+artifacts/
+results/*.png
+results/*.json
+results/*.csv
+results/*.txt
+!results/.gitkeep
+
+# ---- Secrets / local config ----
+.env
+.env.*
+kaggle.json
+
+# ---- Editors / OS ----
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- Large notebooks with outputs ----
+# The canonical notebook is notebooks/01_chest_xray_baseline.ipynb.
+# Keep the original working copy locally, but do not commit a duplicate.
+/DIP_Theory_Assignment(ChestDiseaseDetection).ipynb
+*.nbconvert.ipynb
