@@ -19,18 +19,12 @@ venv/
 env/
 ENV/
 
-# ---- Data (download with scripts/download_data.py) ----
-data/raw/
-data/chest_xray_split/
+# ---- Data ----
 Datasets/
+data/
 
-# ---- Generated artifacts ----
-artifacts/
-results/*.png
-results/*.json
-results/*.csv
-results/*.txt
-!results/.gitkeep
+# ---- Private notes (never publish) ----
+Chest_Xray_Research_Scope.md
 
 # ---- Secrets / local config ----
 .env
@@ -44,8 +38,6 @@ kaggle.json
 Thumbs.db
 desktop.ini
 
-# ---- Large notebooks with outputs ----
-# The canonical notebook is notebooks/01_chest_xray_baseline.ipynb.
-# Keep the original working copy locally, but do not commit a duplicate.
+# ---- Notebook duplicates ----
 /DIP_Theory_Assignment(ChestDiseaseDetection).ipynb
 *.nbconvert.ipynb
