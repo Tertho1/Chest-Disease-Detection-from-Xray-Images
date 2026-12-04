@@ -4,6 +4,10 @@ Four-class classification of chest radiographs into **COVID-19**, **pneumonia**,
 
 This repository turns a Digital Image Processing (DIP) theory-course assignment into a reproducible, extensible research project. It contains the original notebook, a cleaned training/evaluation pipeline, a Gradio demo, and a literature-backed research-scope document.
 
+[![CI](https://github.com/Tertho1/Chest-Disease-Detection-from-Xray-Images/actions/workflows/ci.yml/badge.svg)](https://github.com/Tertho1/Chest-Disease-Detection-from-Xray-Images/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
+
 > **Status:** educational/research prototype. Not a medical device and not validated for clinical use.
 
 ---
